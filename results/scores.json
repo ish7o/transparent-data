@@ -1,0 +1,148 @@
+{
+  "scored_at": "2026-04-21T04:12:14.711110+00:00",
+  "total_companies": 5,
+  "ranking": [
+    {
+      "company": "PZU",
+      "sector": "ubezpieczenia",
+      "ceo": "Andrzej Klesyk",
+      "score": 35,
+      "risk_label": "high",
+      "risk_total": 16.3,
+      "risk_articles_count": 13,
+      "top_categories": [
+        "corruption",
+        "investigation"
+      ]
+    },
+    {
+      "company": "PKN Orlen",
+      "sector": "energia/paliwa",
+      "ceo": "Ireneusz Fąfara",
+      "score": 46,
+      "risk_label": "elevated",
+      "risk_total": 13.4,
+      "risk_articles_count": 16,
+      "top_categories": [
+        "corruption",
+        "money_laundering",
+        "investigation"
+      ]
+    },
+    {
+      "company": "KGHM Polska Miedź",
+      "sector": "wydobycie",
+      "ceo": "Tomasz Zdzikot",
+      "score": 50,
+      "risk_label": "elevated",
+      "risk_total": 12.4,
+      "risk_articles_count": 11,
+      "top_categories": [
+        "corruption",
+        "investigation"
+      ]
+    },
+    {
+      "company": "PGE Polska Grupa Energetyczna",
+      "sector": "energia",
+      "ceo": "Dariusz Marzec",
+      "score": 90,
+      "risk_label": "low",
+      "risk_total": 2.6,
+      "risk_articles_count": 5,
+      "top_categories": [
+        "russia",
+        "investigation",
+        "scandal"
+      ]
+    },
+    {
+      "company": "PKO Bank Polski",
+      "sector": "bankowość",
+      "ceo": "Szymon Midera",
+      "score": 96,
+      "risk_label": "low",
+      "risk_total": 1.0,
+      "risk_articles_count": 1,
+      "top_categories": [
+        "scandal"
+      ]
+    }
+  ],
+  "by_risk_level": {
+    "critical": [],
+    "high": [
+      {
+        "company": "PZU",
+        "sector": "ubezpieczenia",
+        "ceo": "Andrzej Klesyk",
+        "score": 35,
+        "risk_label": "high",
+        "risk_total": 16.3,
+        "risk_articles_count": 13,
+        "top_categories": [
+          "corruption",
+          "investigation"
+        ]
+      }
+    ],
+    "elevated": [
+      {
+        "company": "PKN Orlen",
+        "sector": "energia/paliwa",
+        "ceo": "Ireneusz Fąfara",
+        "score": 46,
+        "risk_label": "elevated",
+        "risk_total": 13.4,
+        "risk_articles_count": 16,
+        "top_categories": [
+          "corruption",
+          "money_laundering",
+          "investigation"
+        ]
+      },
+      {
+        "company": "KGHM Polska Miedź",
+        "sector": "wydobycie",
+        "ceo": "Tomasz Zdzikot",
+        "score": 50,
+        "risk_label": "elevated",
+        "risk_total": 12.4,
+        "risk_articles_count": 11,
+        "top_categories": [
+          "corruption",
+          "investigation"
+        ]
+      }
+    ],
+    "moderate": [],
+    "low": [
+      {
+        "company": "PGE Polska Grupa Energetyczna",
+        "sector": "energia",
+        "ceo": "Dariusz Marzec",
+        "score": 90,
+        "risk_label": "low",
+        "risk_total": 2.6,
+        "risk_articles_count": 5,
+        "top_categories": [
+          "russia",
+          "investigation",
+          "scandal"
+        ]
+      },
+      {
+        "company": "PKO Bank Polski",
+        "sector": "bankowość",
+        "ceo": "Szymon Midera",
+        "score": 96,
+        "risk_label": "low",
+        "risk_total": 1.0,
+        "risk_articles_count": 1,
+        "top_categories": [
+          "scandal"
+        ]
+      }
+    ]
+  }
+}

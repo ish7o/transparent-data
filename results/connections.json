@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "built_at": "2026-04-20T23:04:10.609077+00:00",
+    "total_nodes": 5,
+    "total_edges": 6,
+    "high_risk_edges": 0,
+    "medium_risk_edges": 0,
+    "neutral_edges": 6
+  },
+  "nodes": {
+    "PKN Orlen": {
+      "total_articles": 63,
+      "risky_articles": 14,
+      "connections_count": 3,
+      "risk_score": 0.22,
+      "ceo": "Ireneusz Fąfara",
+      "sector": "energia/paliwa"
+    },
+    "PGE Polska Grupa Energetyczna": {
+      "total_articles": 33,
+      "risky_articles": 1,
+      "connections_count": 2,
+      "risk_score": 0.03,
+      "ceo": "Dariusz Marzec",
+      "sector": "energia"
+    },
+    "KGHM Polska Miedź": {
+      "total_articles": 35,
+      "risky_articles": 7,
+      "connections_count": 2,
+      "risk_score": 0.2,
+      "ceo": "Tomasz Zdzikot",
+      "sector": "wydobycie"
+    },
+    "PKO Bank Polski": {
+      "total_articles": 52,
+      "risky_articles": 2,
+      "connections_count": 4,
+      "risk_score": 0.04,
+      "ceo": "Szymon Midera",
+      "sector": "bankowość"
+    },
+    "PZU": {
+      "total_articles": 41,
+      "risky_articles": 6,
+      "connections_count": 1,
+      "risk_score": 0.15,
+      "ceo": "Andrzej Klesyk",
+      "sector": "ubezpieczenia"
+    }
+  },
+  "edges": [
+    {
+      "company_a": "PKN Orlen",
+      "company_b": "PKO Bank Polski",
+      "weight": 2,
+      "risky_weight": 0,
+      "risk_level": "neutral",
+      "articles": [
+        {
+          "title": "Byli pracownicy PKN Orlen aresztowani ws. korupcji - Polskie Radio 24",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdFVzS0NJcEVSalZtVnNvZk5kYmpEVjBXMHFQMUpwbHVIYTE2R2kwRFBjMG9WVWxzWTlwcTRzNDEtUU9MYVdnbEdmdHg5d1VpNTB2RlJFZ1k0bDBoYVl3RGVYSGUyblZqU2tROXM3LUEteGJ0R2F1MVJUV0RLbXBBX0dOQW5SSkdhdVNYZHc5dk5hLVM1Znc?oc=5",
+          "published_at": "2017-08-31T07:00:00+00:00",
+          "source": "google_news",
+          "matched_keywords": [],
+          "is_risky": false
+        },
+        {
+          "title": "Radio Muzyka Orlen. Tajemnicze związki największego polskiego radia ze spółką Obajtka - OKO.press",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVFZaUUR2dW40VkZwbmxrQUNiTjIwSWNMZTdmVEE4YjhaR1ViSmNpd0JSWjNRRy1WeGJnS1Rmd1RkM3dfbU52MFV4MFc1QWFDbV9tSFg3djloTUNhSVQwbW10bFY4aG1tWWVlWmlzaDlYbkJJdmN1dTFuU1VIWE5BSkVIVVEzLTBWb2pIbk5GNUNDSkpsX3RMTDR3dw?oc=5",
+          "published_at": "2023-10-30T07:00:00+00:00",
+          "source": "google_news",
+          "matched_keywords": [],
+          "is_risky": false
+        }
+      ]
+    },
+    {
+      "company_a": "PGE Polska Grupa Energetyczna",
+      "company_b": "PKO Bank Polski",
+      "weight": 2,
+      "risky_weight": 0,
+      "risk_level": "neutral",
+      "articles": [
+        {
+          "title": "Polski gigant stracił pieniądze. Kierujący spółką powiązaną z PGE odpowiedzą za korupcję - wnp.pl",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeThXcnh6NWxzNWNqVURwT0NLckVwcklGZzRuMTdHZGlPSE5ha0JOTnJOek5PaVI2QzVqTnpuZmRKQ0RtVFFDTE5sdVVZQTcyWjZES2ZkMjFsRXJrUHYxRE1aNTRqMFQycms5SnA4aDVxdUxRblNIS2dhWERMOVJPd1RlbWhlODgteWU1NWZxMHJ2ZFhyQ3hBeUhOUUw1THVhZkNqbXE3X0VRUi1EdmlLNl9zREJndXM4SEwzMTNMam9Vc2RR?oc=5",
+          "published_at": "2025-09-22T07:00:00+00:00",
+          "source": "google_news",
+          "matched_keywords": [],
+          "is_risky": false
+        },
+        {
+          "title": "Dariusz Marzec nie jest już prezesem PGE Polskiej Grupy Energetycznej - Kurier Lubelski",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObHRPWU44M0duMlBsMGtRVmRZQ2QyelNadERoenBCWTdVeE1sOG8wM0VlVlJPcXIwUktEb2RCVG1mdk9qc3RVQ3hRWHVqQ3VQcnprVU1tWnpFelNuLTg5MzRNd3pfUXJnbVNMbFR4MlA5MVJsRENqYTYteFFYQTBBNTlvM2MyaTUtN1BwLUNjRkwzMTFBd0tfeU1qYi1kMlFKT1ZnTmVSc0N4VFpEV09Ca3J3?oc=5",
+          "published_at": "2025-12-09T08:00:00+00:00",
+          "source": "google_news",
+          "matched_keywords": [],
+          "is_risky": false
+        }
+      ]
+    },
+    {
+      "company_a": "PGE Polska Grupa Energetyczna",
+      "company_b": "PKN Orlen",
+      "weight": 1,
+      "risky_weight": 0,
+      "risk_level": "neutral",
+      "articles": [
+        {
+          "title": "Spółka PGE ostrzega przed fałszywą stroną „PGE Energia” - TVP Bydgoszcz",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjdYM2k3UXR4VlhSNC1FYnJES3RMVnJhakQwV2JrRnhKakY3b1BXVmRaYmlRU29POExQdFhCVExGWDAwUHFJN0o4cjNTUE01a08xVzl5cjhBZkNfOFhCTnYxQmJCS0xLN1o0c1I3WXNMcEp6d1pVU3pKNjZ1ZHVfMEtrVm5xbHRlUDJzenNrSkw?oc=5",
+          "published_at": "2023-03-10T08:00:00+00:00",
+          "source": "google_news",
+          "matched_keywords": [],
+          "is_risky": false
+        }
+      ]
+    },
+    {
+      "company_a": "KGHM Polska Miedź",
+      "company_b": "PKO Bank Polski",
+      "weight": 1,
+      "risky_weight": 0,
+      "risk_level": "neutral",
+      "articles": [
+        {
+          "title": "Polski koncern globalnym wiceliderem produkcji srebra!",
+          "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=69e6ad1411f2407789efa778ddf8a338&url=https%3a%2f%2fwgospodarce.pl%2finformacje%2f149775-polski-koncern-globalnym-wiceliderem-produkcji-srebra&c=14053579603056119115&mkt=pl-pl",
+          "published_at": "2026-04-18T03:41:00+00:00",
+          "source": "bing_news",
+          "matched_keywords": [],
+          "is_risky": false
+        }
+      ]
+    },
+    {
+      "company_a": "KGHM Polska Miedź",
+      "company_b": "PKN Orlen",
+      "weight": 1,
+      "risky_weight": 0,
+      "risk_level": "neutral",
+      "articles": [
+        {
+          "title": "Tomasz Zdzikot odwołany z funkcji Prezesa Zarządu KGHM Polska Miedź - CIRE.pl",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDBEVGc0RC04ZTliTmFKRzZxcnFNZWhZM3Rwb2NDOVV1YkFjV1p6SnJUYURWLTRCRDdld0R1OHhKQ2lZNVRkNTFOSzA5SFVQT0lmb1ExWC0yS1RoNVR5dmtScG12RGNIbmpkNUd0elNCb2lxNHBHZ1FoNmdPUVlVbzY2d0hmSEVrUFpfMFNqMVhWYkxEMkZHNUZzTEdiNUEzaVhiVXd6WGRfUEN2Q09VY1QtdmpQNWRQVG5BTg?oc=5",
+          "published_at": "2024-02-14T13:51:05+00:00",
+          "source": "google_news",
+          "matched_keywords": [],
+          "is_risky": false
+        }
+      ]
+    },
+    {
+      "company_a": "PKO Bank Polski",
+      "company_b": "PZU",
+      "weight": 1,
+      "risky_weight": 0,
+      "risk_level": "neutral",
+      "articles": [
+        {
+          "title": "Roszady w dużym polskim banku. Były prezes PZU zrezygnował ze stanowiska - wnp.pl",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY2E2M3lTdVJBV0xIeXRtSlZVX244VGlBMG9PdnNtLU9OUmhKajJVVzU4bU0wNHBmcGtIVXR1aGpJY3lpS3lQSklJcEcwSXM5MmxULWJQMmxfTWFIRGpQcWc3RHA2NE5EdnVocUZWT2VkYmNZbEJxTkl5WE5yenNFTG1qLUhqemYyMjdHczlwU2I1bWtPelppbWp5TXVTY2t2ckJVU2tYMXQ4SlpBd21jT3pyZDVZai1EYUE3cw?oc=5",
+          "published_at": "2025-11-03T08:00:00+00:00",
+          "source": "google_news",
+          "matched_keywords": [],
+          "is_risky": false
+        }
+      ]
+    }
+  ]
+}
